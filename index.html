@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rubén Bareiro Saguier — Biografía, obras y legado</title>
+  <style>
+    :root{
+      --accent:#5a2d82;
+      --muted:#6b6b6b;
+      --bg:#f5f5f7;
+      --card:#ffffff;
+      --maxw:1100px;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#222}
+    header{background:linear-gradient(180deg,var(--accent), #3e1f5b); color:#fff;padding:48px 20px 56px;text-align:center}
+    header h1{margin:0;font-size:2.2rem;letter-spacing:0.6px}
+    header p{margin:8px 0 0;opacity:0.95}
+
+    nav.topnav{display:flex;justify-content:center;gap:12px;padding:12px;background:#fff;border-bottom:1px solid rgba(0,0,0,0.04)}
+    nav.topnav a{color:var(--accent);text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:600}
+    nav.topnav a:hover{background:rgba(90,45,130,0.06)}
+
+    .container{max-width:var(--maxw);margin:28px auto;padding:0 18px}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 8px 22px rgba(21,21,21,0.06);padding:26px;margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:20px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    h2{color:var(--accent);margin-top:0}
+    .muted{color:var(--muted)}
+
+    .hero-image{width:100%;height:220px;border-radius:10px;object-fit:cover;background:linear-gradient(90deg,#efeaf7,#f7f3fb);display:flex;align-items:center;justify-content:center;color:rgba(90,45,130,0.14);font-weight:700}
+
+    ul.clean{padding-left:1rem}
+    dl{display:grid;grid-template-columns:120px 1fr;gap:6px 18px}
+    .timeline{padding-left:0;margin:0}
+    .timeline li{margin:6px 0;padding-left:8px;list-style:none;border-left:2px dashed rgba(0,0,0,0.06);padding-bottom:8px}
+
+    footer{padding:22px;text-align:center;color:white;background:var(--accent);margin-top:20px;border-radius:0}
+
+    .small{font-size:0.9rem}
+    .badge{display:inline-block;background:rgba(90,45,130,0.08);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;margin-right:8px}
+
+    /* simple responsive table for bibliography */
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    table th, table td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+
+    .sources{font-size:0.88rem;color:#444}
+    .credit{font-size:0.82rem;color:var(--muted);margin-top:6px}
+
+    .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .toc a{padding:6px 8px;background:#f3f0f9;border-radius:8px;color:var(--accent);text-decoration:none;font-weight:600}
+
+    /* print-friendly */
+    @media print{header, nav, footer{display:none}.container{max-width:100%}}
+  
+body {
+  background: linear-gradient(180deg, #fafafa, #f0f4f9);
+}
+header {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border-bottom: 6px solid #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+.card {
+  border: 2px solid #e0d4f7;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+h2 {
+  color: #6a11cb;
+  border-left: 6px solid #2575fc;
+  padding-left: 10px;
+  margin-bottom: 12px;
+}
+nav.topnav {
+  background: #ffffff;
+  border-bottom: 2px solid #ddd;
+}
+nav.topnav a {
+  color: #6a11cb;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 8px 14px;
+}
+nav.topnav a:hover {
+  background: #2575fc;
+  color: #fff;
+}
+footer {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border-top: 4px solid #fff;
+  color: #fff;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+h1, h2, h3 {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #6a11cb;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  display: none;
+  transition: background 0.3s;
+}
+#backToTop:hover {
+  background: #2575fc;
+}
+
+
+h1 {
+  color: #fff !important;
+  background: none !important;
+  -webkit-text-fill-color: #fff !important;
+}
+h2, h3 {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* Ajustes tipográficos en móviles */
+body {
+  line-height: 1.6;
+}
+h1 {
+  font-size: 1.8rem;
+}
+h2 {
+  font-size: 1.4rem;
+}
+p, li {
+  font-size: 1rem;
+}
+
+/* Navbar hamburguesa para móviles */
+.menu-toggle {
+  display: none;
+  background: #6a11cb;
+  color: #fff;
+  border: none;
+  font-size: 1.4rem;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  nav.topnav {
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    border: none;
+    background: #fff;
+    padding: 10px;
+  }
+  nav.topnav a {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  nav.topnav.active {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+    margin: 10px auto;
+  }
+}
+
+/* Botón volver arriba más pequeño en móvil */
+@media (max-width: 480px) {
+  #backToTop {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+</style>
+</head>
+<body>
+<button class='menu-toggle'>☰ Menú</button>
+  <header>
+    <h1>Rubén Bareiro Saguier</h1>
+    <p class="small">Escritor, poeta, narrador, ensayista, investigador de la literatura guaraní y diplomático paraguayo</p>
+  </header>
+
+  <nav class="topnav">
+    <a href="#biografia">Biografía</a>
+    <a href="#obra">Obra</a>
+    <a href="#temas">Temas y estilo</a>
+    <a href="#premios">Premios</a>
+    <a href="#bibliografia">Bibliografía</a>
+    <a href="#cronologia">Cronología</a>
+  </nav>
+
+  <main class="container">
+
+    <section class="card">
+      <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1">
+          <h2 id="biografia">Biografía</h2>
+          <p class="muted">Rubén Bareiro Saguier (Villeta, 22 de enero de 1930 — Asunción, 25 de marzo de 2014) es una de las voces centrales de la literatura paraguaya del siglo XX. Su vida estuvo marcada por la actividad estudiantil, la persecución durante la dictadura de Alfredo Stroessner, el exilio en Francia y una trayectoria literaria que abarcó poesía, narrativa, ensayo y estudios sobre la lengua y la literatura guaraní.</p>
+
+          <h3 style="margin-top:18px">Primeros años y formación</h3>
+          <p>Nacido y criado en Villeta, en la orilla del río Paraguay, Bareiro Saguier combinó estudios de derecho y letras en la Universidad Nacional de Asunción. Participó activamente en movimientos estudiantiles y culturales desde joven —experiencias que lo pusieron en conflicto con el autoritarismo del país y lo llevarían, en varias ocasiones, a ser detenido.</p>
+
+          <h3>Persecución, encarcelamiento y exilio</h3>
+          <p>En la década de 1960 y principios de los 70, su compromiso intelectual y la publicación de obras consideradas subversivas provocaron enfrentamientos con el régimen. Tras el reconocimiento internacional de su libro de cuentos <em>Ojo por diente</em> (premiado en Cuba), Bareiro Saguier fue detenido en Paraguay y finalmente expulsado: viviría largos años en Francia, donde se formó académicamente y desarrolló su carrera docente e investigadora.</p>
+
+          <h3>Carrera académica y diplomática</h3>
+          <p>En Francia completó estudios de posgrado (Doctorat d'État en Letras y Ciencias Humanas) y trabajó como lector y profesor en instituciones como la Universidad de París y la Universidad de Vincennes, además de colaborar con centros de investigación. Tras el fin de la dictadura, regresó a la vida pública paraguaya y fue designado embajador de Paraguay en Francia (1994–2003), cargo desde el cual apoyó la promoción cultural de su país.</p>
+
+          <h3>Últimos años y fallecimiento</h3>
+          <p>Al finalizar su función diplomática regresó a Paraguay, donde continuó publicando, investigando y participando en la vida cultural hasta su muerte en 2014. Su obra y su compromiso lo convierten en una figura de referencia para comprender la literatura y la historia cultural paraguaya contemporánea.</p>
+        </div>
+
+        <aside style="width:320px">
+          <img src="bareiro.jpg" alt="Rubén Bareiro Saguier" class="hero-image">
+          <p class="credit">(Reemplaza la imagen de arriba por una foto autorizada si la vas a publicar).</p>
+
+          <div style="margin-top:14px">
+            <h4>Datos rápidos</h4>
+            <dl>
+              <dt>Nombre</dt><dd>Rubén Bareiro Saguier</dd>
+              <dt>Nacimiento</dt><dd>22 enero 1930 — Villeta (Paraguay)</dd>
+              <dt>Fallecimiento</dt><dd>25 marzo 2014 — Asunción (Paraguay)</dd>
+              <dt>Formación</dt><dd>Licenciado en Letras; Doctorat d'État (Francia)</dd>
+              <dt>Actividad</dt><dd>Poeta, narrador, ensayista, investigador, diplomático</dd>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="card" id="obra">
+      <h2>Obra: géneros, títulos y notas</h2>
+      <p class="muted">Bareiro Saguier escribió en distintos géneros: poesía, cuento, ensayo y estudios críticos. A continuación se presenta una selección comentada de su producción.</p>
+
+      <h3>Poesía (selección)</h3>
+      <ul class="clean">
+        <li><strong>Biografía de ausente</strong> (1964) — Primer libro de poemas; el tono del exilio y la ausencia recorre buena parte de su lírica temprana.</li>
+        <li><strong>A la víbora de la mar</strong> (1977) — Poemario que explora la oralidad guaraní y la memoria colectiva.</li>
+        <li><strong>Estancias, errancias y querencias</strong> (1982) — Recuerdos del paisaje y la identidad regional.</li>
+        <li><strong>Camino de andar</strong> (edición revisada por el autor, 2008) — Antología de su poesía.</li>
+      </ul>
+
+      <h3>Cuento y narrativa</h3>
+      <ul class="clean">
+        <li><strong>Ojo por diente</strong> (1971) — Libro de cuentos que obtuvo el Premio Casa de las Américas y que, por su contenido crítico, provocó la reacción de la dictadura y la expulsión del autor.</li>
+        <li><strong>El séptimo pétalo del viento</strong> (1984) — Colección de relatos cuya edición local sufrió censura en su momento.</li>
+        <li><strong>La rosa azul</strong> (2005) — Narrativa breve publicada en su país luego de su retorno.</li>
+      </ul>
+
+      <h3>Ensayo, investigación y estudios culturales</h3>
+      <ul class="clean">
+        <li><strong>Literatura guaraní del Paraguay</strong> — Estudio sobre la tradición oral y escrita en lengua guaraní y su lugar en la cultura paraguaya.</li>
+        <li><strong>Augusto Roa Bastos: caídas y resurrecciones de un pueblo</strong> (1989) — Ensayo crítico sobre la obra del novelista paraguayo.</li>
+        <li><strong>Tentación de la utopía: la república jesuítica del Paraguay</strong> — Ensayos históricos y culturales.</li>
+      </ul>
+
+      <h3>Ediciones, traducciones y archivos</h3>
+      <p class="small">Su obra fue traducida al francés y al inglés; además participó en antologías y publicó estudios sobre la dupla castellano‑guaraní en Paraguay. Muchas ediciones locales (en particular durante los años 70 y 80) circularon primero fuera del país por las condiciones políticas.</p>
+    </section>
+
+    <section class="card" id="temas">
+      <h2>Temas, estilo y aportes</h2>
+      <p>En la obra de Bareiro Saguier se distinguen varios ejes permanentes:</p>
+      <ul>
+        <li><strong>Exilio y memoria:</strong> la experiencia del destierro, la ausencia y la recuperación del pasado rural y familiar están presentes en poesía y narrativa.</li>
+        <li><strong>Violencia política y denuncia:</strong> sus cuentos y ensayos recogen la dureza de los años de represión y la huella de la tortura y la cárcel.</li>
+        <li><strong>Lengua y pluriculturalidad:</strong> profundizó en la importancia del guaraní en la identidad paraguaya y estudió la relación entre oralidad y escritura.</li>
+        <li><strong>Estilo lírico en la prosa:</strong> su trayectoria como poeta marcó una prosa atenta al ritmo, la imaginería y la voz.</li>
+      </ul>
+
+      <p class="credit">Aportes clave: difusión de la literatura guaraní, articulación de estudios culturales sobre Paraguay y defensa de la libertad de expresión.</p>
+    </section>
+
+    <section class="card" id="premios">
+      <h2>Premios y reconocimientos</h2>
+      <ul>
+        <li><strong>Premio Casa de las Américas</strong> (por <em>Ojo por diente</em>, 1971).</li>
+        <li><strong>Premio Nacional de Literatura (Paraguay)</strong> — 2005, por su trayectoria y por obras publicadas en el país.</li>
+        <li>Distinciones académicas en Francia y reconocimientos por su labor en defensa de la cultura y los derechos humanos.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="cronologia">
+      <h2>Cronología — hitos principales</h2>
+      <ul class="timeline">
+        <li><strong>1930:</strong> Nace en Villeta (22 de enero).</li>
+        <li><strong>Décadas de 1940–50:</strong> Activismo estudiantil; estudios en la Universidad Nacional de Asunción (Letras y Derecho).</li>
+        <li><strong>1962–1970s:</strong> Beca y residencia en Francia; publicación de <em>Biografía de ausente</em> (1964) y de <em>Ojo por diente</em> (1971).</li>
+        <li><strong>1972:</strong> Arresto y expulsión de Paraguay; consolidación de su etapa de trabajo académico e investigación en Francia.</li>
+        <li><strong>1980s–1990s:</strong> Publicaciones, ensayos sobre guaraní y retorno gradual a América Latina.</li>
+        <li><strong>1994–2003:</strong> Embajador de Paraguay en Francia; promoción cultural.</li>
+        <li><strong>2005:</strong> Premio Nacional de Literatura (Paraguay).</li>
+        <li><strong>2014:</strong> Fallece en Asunción (25 de marzo).</li>
+      </ul>
+    </section>
+
+    <section class="card" id="bibliografia">
+      <h2>Bibliografía selecta</h2>
+      <table>
+        <thead>
+          <tr><th>Año</th><th>Título</th><th>Género / Comentario</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1964</td><td>Biografía de ausente</td><td>Poesía</td></tr>
+          <tr><td>1971</td><td>Ojo por diente</td><td>Cuentos — Premio Casa de las Américas</td></tr>
+          <tr><td>1977</td><td>A la víbora de la mar</td><td>Poesía</td></tr>
+          <tr><td>1982</td><td>Estancias, errancias y querencias</td><td>Poesía</td></tr>
+          <tr><td>1984</td><td>El séptimo pétalo del viento</td><td>Cuentos</td></tr>
+          <tr><td>1988</td><td>Tentación de la utopía: la república jesuítica del Paraguay</td><td>Ensayo / Historia cultural</td></tr>
+          <tr><td>1989</td><td>Augusto Roa Bastos: caídas y resurrecciones de un pueblo</td><td>Ensayo</td></tr>
+          <tr><td>2004</td><td>Literatura guaraní del Paraguay</td><td>Estudio crítico sobre la tradición guaraní</td></tr>
+          <tr><td>2005</td><td>La rosa azul</td><td>Narrativa</td></tr>
+          <tr><td>2008</td><td>Camino de andar</td><td>Antología poética / edición revisada</td></tr>
+        </tbody>
+      </table>
+
+      <p class="sources">Fuentes consultadas (para ampliar y verificar fechas, ediciones y reseñas): repositorios académicos, Biblioteca Virtual Miguel de Cervantes, Portal Guaraní, Ministerio de Cultura de Paraguay y notas de prensa nacionales e internacionales.</p>
+    </section>
+
+    
+
+  </main>
+
+  <footer>
+    <div style="max-width:var(--maxw);margin:0 auto;padding:8px 16px;color:#fff">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>&copy; 2025 — Página dedicada a Rubén Bareiro Saguier</div>
+    </div>
+  </footer>
+
+
+<script>
+// Fade-in al hacer scroll
+const cards = document.querySelectorAll('.card');
+function showCards() {
+  cards.forEach(card => {
+    const rect = card.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 100) {
+      card.classList.add('visible','fade-in');
+    }
+  });
+}
+window.addEventListener('scroll', showCards);
+window.addEventListener('load', showCards);
+
+// Botón volver arriba
+const backToTop = document.createElement('button');
+backToTop.id = 'backToTop';
+backToTop.innerHTML = '⬆';
+document.body.appendChild(backToTop);
+
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 300) {
+    backToTop.style.display = 'flex';
+  } else {
+    backToTop.style.display = 'none';
+  }
+});
+backToTop.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+</script>
+
+
+<script>
+// Menú hamburguesa
+const toggleBtn = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav.topnav');
+toggleBtn.addEventListener('click', () => {
+  nav.classList.toggle('active');
+});
+</script>
+
+</body>
+</html>
